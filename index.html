@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SenseBar Support</title>
+    <meta name="description" content="Help with SenseBar, the Mac menu bar app for your DualSense controller's battery.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+    <nav>
+        <a href="index.html" aria-current="page">Support</a>
+        <a href="privacy.html">Privacy</a>
+    </nav>
+
+    <svg class="meter" viewBox="0 0 172.4 20" aria-hidden="true">
+        <rect x="0" width="14" height="20" rx="3"/>
+        <rect x="17.6" width="14" height="20" rx="3"/>
+        <rect x="35.2" width="14" height="20" rx="3"/>
+        <rect x="52.8" width="14" height="20" rx="3"/>
+        <rect x="70.4" width="14" height="20" rx="3"/>
+        <rect x="88" width="14" height="20" rx="3"/>
+        <rect x="105.6" width="14" height="20" rx="3"/>
+        <rect class="off" x="123.2" width="14" height="20" rx="3"/>
+        <rect class="off" x="140.8" width="14" height="20" rx="3"/>
+        <rect class="off" x="158.4" width="14" height="20" rx="3"/>
+    </svg>
+
+    <h1>SenseBar Support</h1>
+    <p class="lede">Your DualSense controller's battery, always in the menu bar.</p>
+
+    <section>
+        <h2>Getting started</h2>
+        <ol>
+            <li>Connect your controller to your Mac. For Bluetooth, open System Settings › Bluetooth, hold the controller's Create button and PS button together until its light bar flashes, then click Connect next to it. A USB cable works too.</li>
+            <li>Open SenseBar. It lives in the menu bar, with no Dock icon or window.</li>
+            <li>Click the menu bar item for the popup. Right-click it for Check Controller, Settings and Quit.</li>
+        </ol>
+        <p class="note">Opening SenseBar again from your Applications folder opens its settings.</p>
+        <p class="note">Requires macOS 15 or later. SenseBar is made for the DualSense wireless controller, the only controller it's tested with.</p>
+    </section>
+
+    <section>
+        <h2>Questions</h2>
+
+        <h3>SenseBar says no controller is connected</h3>
+        <p>Press the controller's PS button to wake it. A controller reconnects to the last device it was paired with, so if you last played on a console, pair it with your Mac again as above. After you unplug a USB cable, the controller stays off until you press the PS button.</p>
+
+        <h3>Why does the battery move in 10% steps?</h3>
+        <p>That's how the controller reports its charge. SenseBar shows the middle of each step, so a controller between 90% and 100% shows 95%.</p>
+
+        <h3>Why is there no time left yet?</h3>
+        <p>SenseBar times how long your controller takes to use up a step, while it's connected. Until it has timed one from start to finish, it shows nothing rather than a guess. With two controllers of the same kind connected, it shows none, since it can't tell their timings apart.</p>
+
+        <h3>Where's the battery graph?</h3>
+        <p>It appears under the battery bar once there's 15 minutes of history to draw, and covers the last 24 hours.</p>
+
+        <h3>Turn Off is missing or doesn't work</h3>
+        <p>It's there only over Bluetooth, since a cable keeps the controller powered, and only with one controller connected. The first time, macOS asks to let SenseBar use Bluetooth. If you said no, turn SenseBar on in System Settings › Privacy &amp; Security › Bluetooth.</p>
+
+        <h3>I don't get low-battery notifications</h3>
+        <p>Check that notifications are on for SenseBar in System Settings › Notifications, and that "Alert me when the battery is low" is on in SenseBar's Alerts settings. Focus modes can hold them back.</p>
+
+        <h3>The menu bar item is gone</h3>
+        <p>If "Hide when no controller is connected" is on in SenseBar's settings, the item comes back when a controller connects. To change it, open SenseBar from your Applications folder to get to settings.</p>
+
+        <h3>How do I check for stick drift?</h3>
+        <p>Open the controller check from the popup's gear menu, then let go of the sticks. Each stick shows how far off center it rests; more than 8% with your thumbs off is drift.</p>
+
+        <h3>Can Siri run SenseBar's actions?</h3>
+        <p>Not yet. "Get Controller Battery" and "Turn Off Controller" work in Shortcuts and Spotlight, but on current macOS, Siri only runs actions from certain kinds of apps, such as notes, mail and files, and SenseBar's kind isn't one of them yet.</p>
+    </section>
+
+    <section>
+        <h2>Contact</h2>
+        <p>Write to <a href="mailto:[support email]">[support email]</a>. Say which version of macOS you have and whether the controller is connected over Bluetooth or USB.</p>
+    </section>
+
+    <footer>
+        <p>SenseBar is an independent app. It isn't affiliated with or endorsed by Sony Interactive Entertainment. DualSense and PlayStation are trademarks of Sony Interactive Entertainment Inc.</p>
+        <p>The controller art in SenseBar is rendered from <a href="https://sketchfab.com/3d-models/playstation-5-dualsense-878c1f882808477ab81c2fe86d5a3936">a model by AHarmlessPotato</a>, licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+    </footer>
+</main>
+</body>
+</html>
